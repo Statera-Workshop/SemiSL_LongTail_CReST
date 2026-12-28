@@ -1,0 +1,17 @@
+{
+ "name": "semib_crest",
+ "group": "B5",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "balanced test top-1 (36 classes, long-tailed training)",
+ "value": 0.861,
+ "chance": 0.6564,
+ "first10_loss": 0.73081,
+ "last10_loss": 0.06463,
+ "gpu_h": 0.042,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 12:24",
+ "notes": "CReST (Wei et al. 2021): FixMatch for half the steps, then the unlabelled crops pseudo-labelled by the model are added to the labelled set with class-rebalancing inclusion rates mu_k = (n_(K+1-k) / n_1)^(1/3) (rarest class highest), FixMatch continues for the second half (2 generations); Crop36-LT: 1044 labelled (max 71 / min 7 per class), 9529 unlabelled, 4000 steps; seed 777"
+}
